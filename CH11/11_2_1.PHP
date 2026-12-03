@@ -17,6 +17,6 @@ $link =
         while ($row = mysqli_fetch_assoc($result)) {
              echo "".$row["sno"]." - ".$row["name"]. "<br/>";
         }
-        mysql_free_result($result);
+        mysqli_free_result($result);
     }
     mysqli_close($link);
