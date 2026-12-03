@@ -11,7 +11,7 @@ $link =
     echo"SQL query string $sql<br/>";
 
     if ($result = mysqli_query($link, $sql)) {
-        echo"Student data from myschool_C113181180:<br/>";
+        echo"Student data from myschool_c113181180<br/>";
        
 
         while ($row = mysqli_fetch_assoc($result)) {
