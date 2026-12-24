@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8" />
-<title>ch13-5-2.php</title>
+<title>13-5-2.php</title>
 </head>
 <body>
 <?php
@@ -36,7 +36,7 @@ if (isset($_POST["Insert"])) {  // 按下「新增」按鈕送出表單才執行
    mysqli_close($link);      // 關閉資料庫連接
 }
 ?>
-<form action="ch13-5-2.php" method="post">
+<form action="13-5-2.php" method="post">
 <table border="1">
 <tr><td>學號:</td>
    <td><input type="text" name="Sno" size ="6"/></td>
