@@ -7,6 +7,10 @@ class bookview
     var $page;
     
 function about_me()
+echo "<HR>";
+echo "SID: C113181180<br/>";
+echo "Name: 李似巾<br/>";
+echo "<HR>";
 
 function header()
 {
@@ -15,7 +19,7 @@ function header()
     $this->page= "</head><body>";
 
 }
-private function boolinfo() 
+function content()
 {
     $this->page= "書號: $this->id<br/>";
     $this->page= "書名: $this->title<br/>";
