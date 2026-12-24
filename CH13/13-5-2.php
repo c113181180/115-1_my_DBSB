@@ -18,7 +18,7 @@ if (isset($_POST["Insert"])) {  // 按下「新增」按鈕送出表單才執行
    // 建立新增記錄的SQL指令字串
    $sql ="INSERT INTO students (sno, name, address, ";  // SQL指令前半段(問號是參數位置)
    $sql.="birthday) VALUES (?,?,?,?)";  // SQL指令後半段, 4個問號對應4個參數
-   if ( $stmt = mysqli_prepare($link, $sql) ) {  // 建立Prepared Statement
+   if ( $stmt = mysqli->prepare($link, $sql) ) {  // 建立Prepared Statement
       // 連繫參數的變數
       $stmt->bind_param("ssss",$sno,$name,$address,  // "ssss"表示4個參數都是字串
                              $birthday);  // 第4個參數: 生日
